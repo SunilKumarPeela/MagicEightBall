@@ -63,3 +63,22 @@ switch (randomNumber) {
 
 // Display the Magic Eight Ball's response
 console.log(`The Magic Eight Ball says: ${eightBall}`);
+```
+---
+
+#### Output
+
+```
+Hello, sunil
+sunil has asked - Will I discover new technology?
+Random number: 6
+The Magic Eight Ball says: Outlook not so good
+```
+
+Another possible run:
+```
+Hello, sunil
+sunil has asked - Will I discover new technology?
+Random number: 2
+The Magic Eight Ball says: Reply hazy, try again
+```
